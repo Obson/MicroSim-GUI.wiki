@@ -9,4 +9,4 @@ If we regard a business as a legal entity that employs one or more people to car
 
 **A government-supported commercial business** is one that is partly funded by the government, but also sells goods or services which contribute to its operations. The balance between the two types of funding is generally determined by the government, who may decide that the business has to make a commercial profit. Examples are 'nationalised' industries, such as (in the past) British Rail and, more recently, Royal Bank of Scotland.
 
-**A wholly commercial business** receives no funds from the government except, possibly, as a customer. Most businesses are of this type, ranging from single-person (sole-trader) concerns, in which the owner is also the businesses only employee, to huge corporations employing thousands of people.
+**A wholly commercial business** receives no funds from the government except, possibly, as a customer. Most businesses are of this type, ranging from single-person (sole-trader) concerns, in which the owner is also the business's only employee, to huge corporations employing thousands of people.
