@@ -1,5 +1,5 @@
 ## Definitions
-If we regard a business as a legal entity that employs one or more people to carry out some task and pays them an agreed amount&mdash;called a 'wage' for doing so, we may distinguish three main types of business:
+If we regard a business as a legal entity that employs one or more people to carry out some task and pays them an agreed amount&mdash;called a 'wage'&mdash;for doing so, we may distinguish three main types of business:
 
 1. Government-supported, non-commercial
 2. Government-supported, commercial or partly commercial
