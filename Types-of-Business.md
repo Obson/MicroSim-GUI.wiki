@@ -1,8 +1,10 @@
 ## Definition
 If we regard a business as a legal entity that employs one or more people to carry out some task and pays them an agreed amount&mdash;called a 'wage' for doing so, we may distinguish three main types of business:
 
-* Government-supported, non-commercial
-* Government-supported, commercial or partly commercial
-* Wholly commercial
+1. Government-supported, non-commercial
+2. Government-supported, commercial or partly commercial
+3. Wholly commercial
 
- 
+**A wholly government-supported business** is one that is entirely funded by the government and does not rely for funds on selling its goods or services. Examples are the Civil Service, the NHS, and Parliament itself.
+
+**A government-supported commercial business** is one that is partly funded by the government, but also sells goods or services which contribute to its operations. The balance between the two types of funding is generally determined by the government, who may decide that the business has to make a commercial profit. Examples are 'nationalised' industries, such as (in the past) British Rail and, more recently, Royal Bank of Scotland.
