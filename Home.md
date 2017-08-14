@@ -30,4 +30,4 @@ The following table shows how the two approaches relate.
 <tr><td>-</td><td>Banks</td></tr>
 <table>
 
-*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade, but I hope to add that later. It does allow for banking however.*
+*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for banking.*
