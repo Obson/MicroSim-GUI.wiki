@@ -1,8 +1,17 @@
+## What is MicroSim? ##
+
 **MicroSim** is a micro-economic modelling program. It takes the ideas of SimX&mdash;essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory)&mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents.
 
-The principal components of this system are:
+### Motivation ###
 
-1. Workers
-2. Firms or businesses
-3. Banks
-4. Government
+**Modern Money Theory** (AKA *MMT*, AKA *Modern Monetary Theory*) is a powerful tool for describing what goes on in a sovereign economy at the macro level. It does this by regarding the economy as consisting of a number of sectors that are financially disjoint. Each sector maintains a *balance*, which may be positive or negative, and which is determined by *flows* of funds into and out of the sector.
+
+Although simple, the MMT perspective highlights a number of aspects of sovereign economies that are poorly understood by commentators, policy makers, and (even) many economists. Some of its most important conclusions are:
+
+1. Government expenditure pays for taxation, not the other way around.
+2. A sovereign nation cannot become bankrupt in its own currency.
+3. The so-called 'National Debt' is not a liability in the sense of being a burden on current or future generations.
+
+MMT also has some striking political implications. For example, it is easy to show that 'austerity' is precisely the wrong way to deal with a recession. Further, it fails to show any direct link between government spending and inflation&mdash;rather, it suggests that the limit to non-inflationary spending is determined by the economic capacity.
+
+Some time ago (2016) I wrote a computer program that modelled the structure of a sovereign economy as seen from an MMT perspective. (This program was called SimX.)
