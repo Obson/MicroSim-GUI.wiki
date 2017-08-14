@@ -2,7 +2,7 @@
 
 **MicroSim** is a micro-economic modelling program. It takes the ideas of SimX&mdash;essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory)&mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents.
 
-### Motivation ###
+### Motivation, History and Purpose ###
 
 **Modern Money Theory** (AKA *MMT*, AKA *Modern Monetary Theory*) is a powerful tool for describing what goes on in a sovereign economy at the macro level. It does this by regarding the economy as consisting of a number of sectors that are financially disjoint. Each sector maintains a *balance*, which may be positive or negative, and which is determined by *flows* of funds into and out of the sector.
 
