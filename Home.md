@@ -24,6 +24,7 @@ The following table shows how the two approaches relate.
 
 <table border="0" cellspacing="20">
 <tr><td><b>SimX</b></td><td><b>MicroSim</b></td></tr>
+<tr><td>Macro level</td><td>Micro level</td></tr>
 <tr><td>Government sector</td><td>The Government</td></tr>
 <tr><td>Producers sector</td><td>Individual firms</td></tr>
 <tr><td>Households sector</td><td>Individual workers</td></tr>
