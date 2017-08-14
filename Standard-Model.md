@@ -1,0 +1,1 @@
+By a Standard Model, we mean one in which the parameters are set up in such a way that the model's behaviour is reasonably simple to understand, and which is sufficiently similar to real-world behaviour that it's easy to conjecture how changes to the model would relate to changes in the real world.  
