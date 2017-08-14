@@ -14,4 +14,4 @@ Although simple, the MMT perspective highlights a number of aspects of sovereign
 
 MMT also has some striking political implications. For example, it is easy to show that 'austerity' is precisely the wrong way to deal with a recession. Further, it fails to show any direct link between government spending and inflation&mdash;rather, it suggests that the limit to non-inflationary spending is determined by the economic capacity.
 
-Some time ago (2016) I wrote a computer program that modelled the structure of a sovereign economy as seen from an MMT perspective. (This program was called SimX.)
+Some time ago (2016) I wrote a computer program that modelled the structure of a sovereign economy as seen from an MMT perspective. (This program was called SimX.) I used the model to explore how a sovereign economy would behave under various conditions, and the results were documented in my paper [Comprehensible Economics].
