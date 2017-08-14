@@ -5,3 +5,7 @@ In a sovereign nation money is created by Government and passed into the economy
 3. Payment of interest to financial institutions which have purchased Government 'bonds'.
 4. Payment of 'welfare' to individuals
 5. Supporting borrowing from banks via the Treasury and the Central Bak.
+
+## Definition ##
+
+A **sovereign nation** is one whose Government creates the money legally recognised as the nation's currency, and levies taxes in that currency.
