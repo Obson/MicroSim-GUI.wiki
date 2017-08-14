@@ -18,6 +18,14 @@ Some time ago (2016) I wrote a computer program that modelled the structure of a
 
 However, it was evident that while MMT was a powerful tool in the description and analysis of an economy at the macro level, it had little to say at the micro level. More specifically, it was concerned with the question of wealth creation, but not with wealth distribution.
 
-Now, there is little point in producing vast wealth if it only accrues to the already wealthy, and the huge disparities in wealth that are the norm in many advanced capitalist democracies are an absurdity, or even, many would argue, an obscenity. Accordingly, I decided to take the principles of MMT and to incorporate them into an otherwise 'value-free' economic model that would function at a much more micro level. In other words, rather than simply representing interactions (flows) between sectors, it would represent the individual agents that make up those sectors. The following table shows how the two approaches relate.
+Now, there is little point in producing vast wealth if it only accrues to the already wealthy, and the huge disparities in wealth that are the norm in many advanced capitalist democracies are an absurdity, or even, many would argue, an obscenity. Accordingly, I decided to take the principles of MMT and to incorporate them into an otherwise 'value-free' economic model that would function at a much more micro level. In other words, rather than simply representing interactions (flows) between sectors, it would represent the individual agents that make up those sectors, and the interactions between them. The following table shows how the two approaches relate.
 
- 
+<table border="0" cellspacing="20">
+<tr><td><b>SimX</b></td><td><b>MicroSim</b></td></tr>
+<tr><td>Government sector</td><td>The Government</td></tr>
+<tr><td>Producers sector</td><td>Individual firms</td></tr>
+<tr><td>Households sector</td><td>Individual workers</td></tr>
+<tr><td>-</td><td>Banks</td></tr>
+<table>
+
+*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade, but I hope to add that later. It does allow for banking however.*
