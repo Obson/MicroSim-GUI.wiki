@@ -22,13 +22,13 @@ I would argue that there is little point in producing wealth if it only accrues 
 
 The following table shows how the two approaches relate.
 
-<table border="0" cellspacing="20">
-<tr><td><b>SimX</b></td><td><b>MicroSim</b></td></tr>
-<tr><td>Macro level</td><td>Micro level</td></tr>
-<tr><td>Government sector</td><td>The Government</td></tr>
-<tr><td>Producers sector</td><td>Individual firms</td></tr>
-<tr><td>Households sector</td><td>Individual workers</td></tr>
-<tr><td>-</td><td>Banks</td></tr>
-<table>
+SimX              |    MicroSim
+:-----:           |    :----:
+Macro level       | Micro level
+Government sector | The Government
+Producers sector  | Individual businesses
+Households sector | Individual workers
+--                | Banks
+
 
 *Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for banking.*
