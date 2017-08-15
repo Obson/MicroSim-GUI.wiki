@@ -6,7 +6,7 @@
 
 ## Measurement
 
-Inflation may be easy to define, but in the real world it is difficult to measure, principally because goods and services do not all increase or decrease in price at the same rate. Much attention therefore is given to the contents of the 'basket', which are generally chosen to represent the basic requirements of a 'typical' persons life. Since these also change as a result of both technological and socio-political changes, an acceptable, if somewhat arbitrary standard simply has to be agreed by economists, politicians, and statisticians. In the UK the official standard is defined and updated by [the Office for National Statistics](https://www.ons.gov.uk/economy/inflationandpriceindices/articles/ukconsumerpriceinflationbasketofgoodsandservices/2017).
+Inflation may be easy to define, but in the real world it is difficult to measure, principally because goods and services do not all increase or decrease in price at the same rate. Much attention therefore is given to the contents of the 'basket', which are generally chosen to represent the basic requirements of a 'typical' persons life. Since these also change as a result of both technological and socio-political changes, an acceptable, if somewhat arbitrary standard has to be agreed by economists, politicians, and statisticians. In the UK the official standard is defined and updated by [the Office for National Statistics](https://www.ons.gov.uk/economy/inflationandpriceindices/articles/ukconsumerpriceinflationbasketofgoodsandservices/2017).
 
 ## Modelling Inflation
 
