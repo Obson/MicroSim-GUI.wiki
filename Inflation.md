@@ -18,9 +18,7 @@ Now, labour isn't always easy to come by. To take the (theoretical) extreme case
 
 But we are assuming the reason for this change is simply that there are no other potential employees available, not that the employee's labour is inherently worth more than the standard unit labour cost. Let's suppose the employee requires a 20% increase to change jobs; then the employer is paying 120% of the standard unit labour cost for 100% of the standard unit of labour. If this were to happen generally it would mean that, as far as labour is concerned anyway, the level of inflation was 20%.
 
-## Definition
-
-In MicroSim terms then we can define inflation as an increase in the cost of labour, given by actual unit labour cost divided by standard unit labour cost (generally converted to a percentage increase or decrease for discussion or commentary purposes).
+In MicroSim terms then we can treat inflation as an increase in the cost of labour, given by actual unit labour cost divided by standard unit labour cost (generally converted to a percentage increase or decrease for discussion or commentary purposes).
 
 ### Runaway inflation
 
