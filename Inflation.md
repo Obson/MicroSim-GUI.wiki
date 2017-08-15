@@ -22,6 +22,6 @@ In MicroSim terms then we can treat inflation as an increase in the cost of labo
 
 ### Runaway inflation
 
-Of course, if it *were* to happen generally it wouldn't stop there.  Employment would still be at 100% and whatever an employer had gained by acquiring the employees of other companies would almost immediately be lost again as other companies acquired their employees. The increased costs of labour would have to be passed on to customers, who are, of course, those self-same employees, and the process would repeat but with an ever-rising baseline.
+Of course, if it *were* to happen generally it wouldn't stop there.  Employment would still be at 100% and whatever an employer had gained by acquiring the employees of other companies would almost immediately be lost again as other companies acquired *their* employees. The increased costs of labour would have to be passed on to customers, who are, of course, those self-same employees, and the process would repeat but with an ever-rising baseline.
 
 This scenario has led many economists to regard full employment as inherently inflationary and try to devise an acceptable level of unemployment that would avoid the problem.
