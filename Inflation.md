@@ -12,4 +12,7 @@ Inflation may be easy to define, but in the real world it is difficult to measur
 
 MicroSim has, with one important exception, no concept of prices. It is assumed that when someone makes a purchase  (in MicroSim terms, when a worker pays a firm) they get what they pay for &mdash; the value of the goods is assumed to equal their cost. The question of inflation doesn't arise, because we are not corned with what the money is spent on, or its price.
 
-The crucial exception to all this is the cost of labour. MicroSim uses as standard (but user-modifiable) *unit labour cost*. 
+The crucial exception to all this is the cost of labour. MicroSim uses as standard (but user-modifiable) *unit labour cost*. This represents a rather subtle concept, the intrinsic value of a standard unit of labour over a unit period of time.
+
+> This notion may be easily applied to non-human labour, so that a firm may be able to increase its productivity &mdash; particularly in times of full employment &mdash; by continuing to invest, but in machinery and other capital equipment. 
+
