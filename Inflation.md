@@ -20,6 +20,8 @@ But we are assuming the reason for this change is simply that there are no other
 
 In MicroSim terms then we can treat inflation as an increase in the cost of labour, given by actual unit labour cost divided by standard unit labour cost (generally converted to a percentage increase or decrease for discussion or commentary purposes).
 
+> An implication of this is that it makes sense to set the 'unit labour cost' to something convenient. Accordingly the default value in MicroSim is 100, so that an increase (or decrease) can be read off directly as a percentage.
+
 ### Runaway inflation
 
 Of course, if it *were* to happen generally it wouldn't stop there.  Employment would still be at 100% and whatever an employer had gained by acquiring the employees of other companies would almost immediately be lost again as other companies acquired *their* employees. The increased costs of labour would have to be passed on to customers, who are, of course, those self-same employees, and the process would repeat but with an ever-rising baseline.
