@@ -8,6 +8,8 @@ Parameters are set up by creating a new model or by selecting and existing model
 
 >The reason why this dialog takes the form of a 'wizard' is that at a later stage I plan to allow 'conditional parameters'. These will (as the name implies) take effect when specified conditions apply (such as government expenditure exceeding a certain amount), and each set will have its own page in the wizard.
 
+> Note that all businesses in a model use exactly the same parameters, but this doesn't mean they will behave in exactly the same way. Random numbers are used at various decision points as as time goes by these differences will build up, so avoiding (I hope) the '[fallacy of composition](https://en.wikipedia.org/wiki/Fallacy_of_composition)'. See also the information on [[granularity|Granularity]].
+
 The following settings represent a first attempt at a Standard Model.
 
 ### Target Employment Rate
@@ -52,4 +54,10 @@ This figure is the probability, expressed as a percentage, that a new business (
 
 *Default 100*
 
-After a business has paid its employees
+After a business has paid its employees, it first decides whether it wishes, and can afford to expand, and how much this will cost in terms of wages and deductions. If it has any money left it then decides how much to keep 'in  reserve'. This is determined by the percentage *reserve rate*. Anything left over is then distributed as bonuses. For the sake of simplicity we want to avoid distributing bonuses altogether in the Standard Model, so we set the reserve rate to 100%.
+
+### Investment Rate
+
+*Default 2*
+
+This is 
