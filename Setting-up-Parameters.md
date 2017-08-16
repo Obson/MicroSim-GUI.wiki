@@ -60,4 +60,6 @@ After a business has paid its employees, it first decides whether it wishes, and
 
 *Default 2*
 
-This is 
+This is businesses' preferred expansion rate expressed as a percentage. The figure gives the proportion of funds available (after paying existing employees' wages) that will be reserved to pay new employees, and thus the number of new employees it will attempt to hire. 
+
+A surprisingly small percentage give rise to a moderate rate of expansion over time, and experimentation shows a mere 2% to be a good starting point. Too large a figure can result in unemployment as staff are taken on but may have to be fired soon after as the funds are not always sufficient to pay them. 
