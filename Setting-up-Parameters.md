@@ -2,7 +2,7 @@
 
 The *Standard Model* is one in which the parameters are set up so that the model's behaviour is reasonably simple to understand, and which is sufficiently similar to real-world behaviour that it's easy to conjecture how changes to the model would relate to changes in the real world. Once we have set up a standard model we can vary the parameters to obtain and study the behaviour of other, non-standard models.
 
-> Note that all businesses in a model use exactly the same parameters, but this doesn't mean they will behave in exactly the same way. Random numbers are used at various decision points as as time goes by these differences will build up, so avoiding (I hope) the '[fallacy of composition](https://en.wikipedia.org/wiki/Fallacy_of_composition)'. See also the information on [[granularity|Granularity]].
+> Note that all businesses in a model use exactly the same parameters, but this doesn't mean they will behave in exactly the same way. Random numbers are used at various decision points, and as time goes by the resulting differences will accumulate, so avoiding (I hope) the '[fallacy of composition](https://en.wikipedia.org/wiki/Fallacy_of_composition)'. See also the information on [[granularity|Granularity]].
 
 ## Parameters
 
