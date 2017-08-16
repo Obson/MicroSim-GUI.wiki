@@ -10,6 +10,16 @@ Parameters are set up by creating a new model or by selecting and existing model
 
 The following settings represent a first attempt at a Standard Model.
 
-1. Target Number Employed  
+### Target Employment Rate
+
+*Default 95*
+
+I'll probably change the name of this parameter. It's a legacy of a rudimentary version that only had one business, and that was owned by the government. In that situation the level of government expenditure directly determined (if you made a number of simplifications, like 'no sales tax') the level of employment. This no longer applies, but it still uses the same calculation. In the mean time just leave it at 95. It works!
+
+### Propensity to Consume
+
+*Default 80*
+
+This is the proportion of a worker's funds (income + savings) he or she will spend each period. The rest is kept for a 'rainy day'.
 
 
