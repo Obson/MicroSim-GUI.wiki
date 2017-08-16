@@ -48,7 +48,7 @@ The system works perfectly well without sales tax, providing income tax is non-z
 
 *Default 0*
 
-This figure is the probability, expressed as a percentage, that a new business (or, depending on granularity, businesses) will come into being at the end of any given period. It is intended to simulate a situation where there is a growth in the number of businesses over a period of time. In most circumstances it's best left at zero as the results can be quite hard to interpret.
+This figure is the probability, expressed as a percentage, that a new business (or, [[depending on granularity|Granularity]], businesses) will come into being at the end of any given period. It is intended to simulate a situation where there is a growth in the number of businesses over a period of time. In most circumstances it's best left at zero as the results can be quite hard to interpret.
 
 ### Reserve Rate
 
