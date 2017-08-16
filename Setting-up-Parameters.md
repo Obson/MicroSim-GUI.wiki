@@ -62,4 +62,23 @@ After a business has paid its employees, it first decides whether it wishes, and
 
 This is businesses' preferred expansion rate expressed as a percentage. The figure gives the proportion of funds available (after paying existing employees' wages) that will be reserved to pay new employees, and thus the number of new employees it will attempt to hire. 
 
-A surprisingly small percentage give rise to a moderate rate of expansion over time, and experimentation shows a mere 2% to be a good starting point. Too large a figure can result in unemployment as staff are taken on but may have to be fired soon after as the funds are not always sufficient to pay them. 
+A surprisingly small percentage gives rise to a moderate rate of expansion over time, and experimentation shows a mere 2% to be a good starting point. Too large a figure can result in unemployment as staff are taken on but may have to be fired soon after as the funds are not always sufficient to pay them. 
+
+### Unemployment Benefit Rate
+
+*Default 60*
+
+This is (as a percentage) the proportion of the standard unit wage that is paid to workers who are [[unemployed|Employment Status]]. In the standard model it is immaterial because the model will run for 1000 iterations (the maximum allowed) with zero employment. However, as soon as any of the parameters are modified there is a possibility of unemployment so it makes sense to be prepared with a plausible figure here.
+
+### Central Bank Lending Rate
+
+*Default 1*
+
+This is the (percentage) rate at which the Central Bank lends to clearing banks. At present the figure is immaterial as we do not yet model this aspect of the operation, but I hope to add it soon.
+
+### Clearing Bank Lending Rate
+
+*Default 3*
+
+This is the (percentage) rate at which the clearing banks lend to businesses. If a business borrows to pay its employees, this is the rate of interest it will have to pay to the bank.
+
