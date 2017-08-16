@@ -82,3 +82,6 @@ This is the (percentage) rate at which the Central Bank lends to clearing banks.
 
 This is the (percentage) rate at which the clearing banks lend to businesses. If a business borrows to pay its employees, this is the rate of interest it will have to pay to the bank.
 
+### Borrow if needed to pay wages
+
+*Default* **Never**
