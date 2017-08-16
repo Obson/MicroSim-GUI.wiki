@@ -1,5 +1,0 @@
-By a Standard Model, we mean one in which the [[parameters are set up|Parameters of the Model]] in such a way that the model's behaviour is reasonably simple to understand, and which is sufficiently similar to real-world behaviour that it's easy to conjecture how changes to the model would relate to changes in the real world.
-
-One of the first tasks once the functionality of the program was working, was to find a standard model. This involved a closer scrutiny of the built in behaviour and called for some organisational changes.
-
-One of these related to the ease with which firms could recruit. Initially there were no constraints, which meant that there was in effect an endless supply of 'ghost workers', regardless of the actual population size. The program was duly modified to make recruiting progressively more difficult (more likely to fail) the smaller the proportion of the population that is available for employment. Whether this is an accurate reflection of the real-world situation is not known, but clearly it is a plausible approximation.
