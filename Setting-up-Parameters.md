@@ -34,4 +34,4 @@ In the real world the theory behind pre-tax deductions is that they provide prem
 
 *Default 10*
 
-Taxation is as essential a part of the fiscal network as is Government spending but it doesn't have to be high. For the purposes of study 10% is a good starting point.
+Taxation is as essential a part of the fiscal network as is [[Government spending|Government Spending]] but it doesn't have to be high. For the purposes of study 10% is a good starting point.
