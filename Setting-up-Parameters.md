@@ -35,3 +35,21 @@ In the real world the theory behind pre-tax deductions is that they provide prem
 *Default 10*
 
 Taxation is as essential a part of the fiscal network as is [[Government spending|Government Spending]] but it doesn't have to be high. For the purposes of study 10% is a good starting point.
+
+### Sales Tax
+
+*Default 0*
+
+The system works perfectly well without sales tax, providing income tax is non-zero, so we leave it out in the Standard Model.
+
+### Business Creation Rate
+
+*Default 0*
+
+This figure is the probability, expressed as a percentage, that a new business (or, depending on granularity, businesses) will come into being at the end of any given period. It is intended to simulate a situation where there is a growth in the number of businesses over a period of time. In most circumstances it's best left at zero as the results can be quite hard to interpret.
+
+### Reserve Rate
+
+*Default 100*
+
+After a business has paid its employees
