@@ -2,13 +2,13 @@
 
 The *Standard Model* is one in which the parameters are set up so that the model's behaviour is reasonably simple to understand, and which is sufficiently similar to real-world behaviour that it's easy to conjecture how changes to the model would relate to changes in the real world. Once we have set up a standard model we can vary the parameters to obtain and study the behaviour of other, non-standard models.
 
+> Note that all businesses in a model use exactly the same parameters, but this doesn't mean they will behave in exactly the same way. Random numbers are used at various decision points as as time goes by these differences will build up, so avoiding (I hope) the '[fallacy of composition](https://en.wikipedia.org/wiki/Fallacy_of_composition)'. See also the information on [[granularity|Granularity]].
+
 ## Parameters
 
 Parameters are set up by creating a new model or by selecting and existing model and clicking the `Setup` button. In either case the 'Parameter Wizard' appears. Simply set the parameters as required and click `Done`. 
 
 >The reason why this dialog takes the form of a 'wizard' is that at a later stage I plan to allow 'conditional parameters'. These will (as the name implies) take effect when specified conditions apply (such as government expenditure exceeding a certain amount), and each set will have its own page in the wizard.
-
-> Note that all businesses in a model use exactly the same parameters, but this doesn't mean they will behave in exactly the same way. Random numbers are used at various decision points as as time goes by these differences will build up, so avoiding (I hope) the '[fallacy of composition](https://en.wikipedia.org/wiki/Fallacy_of_composition)'. See also the information on [[granularity|Granularity]].
 
 The following settings represent a first attempt at a Standard Model.
 
