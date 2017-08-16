@@ -28,5 +28,5 @@ This is the proportion of a worker's funds (income + savings) he or she will spe
 
 *Default 0*
 
-In the real world the theory behind pre-tax deductions is that they provide premiums for National Insurance. In practice they do nothing of the sort and are merely an irritating complication &mdash; a sort of 'poll-tax' on employment. They appear to have no systematic effect on economic outcomes other than generally depressing activity. In the Standard Model we have the luxury of being able to leave them out altogether. 
+In the real world the theory behind pre-tax deductions is that they provide premiums for National Insurance. In practice they do nothing of the sort and are merely an irritating complication &mdash; a sort of 'poll-tax' on employment. They appear to have no systematic effect on economic outcomes other than generally depressing activity. In the Standard Model we have the luxury of being able to leave them out altogether, so we do. 
 
