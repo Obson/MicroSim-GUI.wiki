@@ -10,7 +10,7 @@ Parameters are set up by creating a new model or by selecting and existing model
 
 >The reason why this dialog takes the form of a 'wizard' is that at a later stage I plan to allow 'conditional parameters'. These will (as the name implies) take effect when specified conditions apply (such as government expenditure exceeding a certain amount), and each set will have its own page in the wizard.
 
-The following settings represent a first attempt at a Standard Model.
+The following settings represent a first attempt at a Standard Model. When creating a new model they are available as default settings.
 
 ### Target Employment Rate
 
