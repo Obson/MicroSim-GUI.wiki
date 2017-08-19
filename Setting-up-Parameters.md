@@ -22,7 +22,7 @@ This figure gives (as a percentage) the approximate proportion of the total popu
 population x employment rate x standard unit wage x income tax rate
 ~~~
 
-So if population = 1000, employment rate is 0.95 (or 95%), unit wage is 100, and income tax rate is 0.1 (or 10%), then government expenditure per period will be
+So if population is 1000, employment rate is 0.95 (or 95%), unit wage is 100, and income tax rate is 0.1 (or 10%), then government expenditure per period will be
 
 ~~~
 1000 x 0.95 x 100 x 0.1 = 9500
