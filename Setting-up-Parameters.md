@@ -16,9 +16,19 @@ When creating a new model you can choose to import the parameters associated wit
 
 *Default 95*
 
-I'll probably change the name of this parameter. It's a legacy of a rudimentary version that only had one business, and that business was owned by the government. In that situation the level of government expenditure directly determined (if you made a number of simplifications, like 'no sales tax') the level of employment. This no longer applies, but it still uses the same calculation.
+This figure gives (as a percentage) the approximate proportion of the total population that will be employed in the Standard Model. It is used to calculate the amount of direct government expenditure as
 
-In the mean time just leave it at 95. It works!
+~~~
+population x employment rate x standard unit wage x income tax rate
+~~~
+
+So if population = 1000, employment rate is 0.95 (or 95%), unit wage is 100, and income tax rate is 0.1 (or 10%), then government expenditure per period will be
+
+~~~
+1000 x 0.95 x 100 x 0.1 = 9500
+~~~
+
+not including unemployment benefit or 'unbudgeted' support for government owned businesses.
 
 ### Propensity to Consume
 
