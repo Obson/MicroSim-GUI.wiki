@@ -88,4 +88,4 @@ This is the (percentage) rate at which the clearing banks lend to businesses. If
 
 *Default* **Never**
 
-If a business finds itself with insufficient funds to pay its employees' wages it can ask a bank for credit. At present a bank will always provide a loan to a business (if asked) but I propose to introduce a degree of uncertainty into this process. Whether businesses will apply for loans depends on this setting, which can be 'never' (0%), 'rarely' (25%), 'sometimes' (50%), 'usually' (75%) or 'always' (100%). For the Standard Model this setting is immaterial businesses always have sufficient funds to pay their employees'. 
+If a business finds itself with insufficient funds to pay its employees' wages it can ask a bank for credit. At present a bank will always provide a loan to a business (if asked) but I propose to introduce a degree of uncertainty into this process. Whether businesses will apply for loans depends on this setting, which can be 'never' (0%), 'rarely' (25%), 'sometimes' (50%), 'usually' (75%) or 'always' (100%). For the Standard Model this setting is immaterial as businesses always have sufficient funds to pay their employees'. 
