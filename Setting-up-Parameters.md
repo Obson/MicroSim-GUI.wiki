@@ -6,7 +6,7 @@ The *Standard Model* is one in which the parameters are set up so that the model
 
 ## Parameters
 
-Parameters are set up by creating a new model or by selecting and existing model and clicking the `Setup` button. In either case the 'Parameter Wizard' appears. Simply set the parameters as required and click `Done`. 
+Parameters are set up by creating a new model or by selecting and existing model and clicking the `Setup` button. In either case the 'Parameter Wizard' appears. Simply set the parameters as required and click `Done`. When creating a new model you can choose to import the parameters associated with any existing model, or the Standard Model. If you choose the Standard Model the parameters will default to those listed below.
 
 >The reason why this dialog takes the form of a 'wizard' is that at a later stage I plan to allow 'conditional parameters'. These will (as the name implies) take effect when specified conditions apply (such as government expenditure exceeding a certain amount), and each set will have its own page in the wizard.
 
