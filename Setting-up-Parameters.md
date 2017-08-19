@@ -16,7 +16,7 @@ When creating a new model you can choose to import the parameters associated wit
 
 *Default 95*
 
-This figure gives (as a percentage) the approximate proportion of the total population that will be employed in the Standard Model. It is used to calculate the amount of direct government expenditure as
+This figure gives (as a percentage) the approximate proportion of the total population that will be employed (in the Standard Model). It is used to calculate the amount of direct government expenditure as
 
 ~~~
 population x employment rate x standard unit wage x income tax rate
