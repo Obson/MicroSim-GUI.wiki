@@ -64,7 +64,7 @@ For the sake of simplicity we want to ensure that in the Standard Model all the 
 
 This is businesses' preferred expansion rate expressed as a percentage. The figure gives the proportion of funds available (after paying existing employees' wages) that will be reserved to pay new employees, and thus the number of new employees it will attempt to hire. 
 
-A surprisingly small percentage gives rise to a moderate rate of expansion over time, and experimentation shows a mere 2% to be a good starting point. Too large a figure can result in unemployment as staff are taken on but may have to be fired soon after as the funds are not always sufficient to pay them. 
+A surprisingly small percentage gives rise to a moderate rate of expansion over time, and experimentation shows a mere 2% to be a good starting point since it elinimates unemployment altogether. Too large a figure can result in unemployment as staff are taken on but may have to be fired soon after as the funds are not always sufficient to pay them. An alternative approach is to use a higher figure and borrow from the bank when there are insufficient funds to pay wages. (See *Borrow if needed to pay wages* below.)
 
 ### Unemployment Benefit Rate
 
