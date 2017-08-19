@@ -50,11 +50,13 @@ The system works perfectly well without sales tax, providing income tax is non-z
 
 This figure is the probability, expressed as a percentage, that a new business (or, [[depending on granularity|Granularity]], businesses) will come into being at the end of any given period. It is intended to simulate a situation where there is a growth in the number of businesses over a period of time. In most circumstances it's best left at zero as the results can be quite hard to interpret.
 
-### Reserve Rate
+### Profit Distribution Rate
 
 *Default 100*
 
-After a business has paid its employees, it first decides whether it wishes, and can afford to expand, and how much this will cost in terms of wages and deductions. If it has any money left it then decides how much to keep 'in  reserve'. This is determined by the percentage *reserve rate*. Anything left over is then distributed as bonuses. For the sake of simplicity we want to avoid distributing bonuses altogether in the Standard Model, so we set the reserve rate to 100%.
+After a business has paid its employees, it first decides whether it wishes, and can afford to expand, and how much this will cost in terms of wages and deductions. If it has any money left (profit) it then decides how much to distribute to its employees as bonuses, dividends, etc. This is determined by the percentage *Profit distribution rate*. This is (currently) distributed equally among employees as 'bonus', and anything left over remains 'in reserve'. On a balance sheet this would be shown as 'retained profits'.
+
+For the sake of simplicity we want to ensure that in the Standard Model all the income a business receives (beyond what is needs to retain to cover expected commitments &mdash; i.e. future wages) is paid out again to its employees, so we set the profit distribution rate to 100%.
 
 ### Investment Rate
 
