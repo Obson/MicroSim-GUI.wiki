@@ -1,1 +1,1 @@
-An installable application bundle for OSX is available on request.
+An installable application bundle for OSX will be available on request.
