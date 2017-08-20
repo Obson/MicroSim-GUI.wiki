@@ -1,1 +1,1 @@
-An installable application bundle for OSX will be available on request.
+An installable application bundle for OSX is available on request. GitHub doesn't allow direct messaging, so just open an issue containing your query and I'll get back to you.
