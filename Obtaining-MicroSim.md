@@ -1,1 +1,1 @@
-An installable application bundle for OSX is available on request. GitHub doesn't allow direct messaging, so just open an issue containing your query and I'll get back to you. Or just [[clone the source|]] and build it yourself.
+An installable application bundle for OSX is available on request. GitHub doesn't allow direct messaging, so just open an issue containing your query and I'll get back to you. Or just [[clone the source|https://github.com/Obson/MicroSim-GUI]] and build it yourself.
