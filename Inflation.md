@@ -30,7 +30,7 @@ This scenario has led many economists to regard full employment as inherently in
 
 ### Role of taxation
 
-At significantly less than full employment the level of taxation can be used, along with government spending level, to determine the growth (or otherwise) of the economy. The lower the taxation level and the higher the level of government spending, the larger the economy becomes. (In this context, when we refer to government spending we mean spending on direct support of government industries, not procurement of public assets by purchasing them from  private companies.) After a certain amount of time (longer if the taxation level is lower) the deficit will always tend to zero.
+At significantly less than full employment the level of taxation can be used, along with government spending level, to determine the growth (or otherwise) of the economy. The lower the taxation level and the higher the level of government spending, the larger the economy becomes. After a certain amount of time (longer if the taxation level is lower) the deficit will always tend to zero.
 
 However, when there is full employment this is no longer the case. Here we find that the level of taxation required to reduce the deficit to zero is equal to the size of the government-supported sector of the economy relative to that of the economy as a whole. So if the size of the NHS, armed forces, state education, etc. is, say, 20% of tat of the whole economy the effective rate of taxation needs to be 20%. More, and the government will have a surplus; less, and it will sustain a deficit.
 
