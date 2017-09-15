@@ -6,3 +6,6 @@ The second is to approach the labour market with an increased wage offer. Ignori
 
 The comparison between the two approaches isn't exact, however, since in the first case every employee could be seen as entitled to a 10% increase in wages, while in the second only the additional employee would benefit. Further in the cold case the business ends up with 11 employees instead of 10, and no capital equipment.
 
+We were constrained in this example by the need to keep the numbers simple. Nevertheless it seems reasonably clear that once full employment has been reached we can still invest and in doing so change both the cost of labour and the returns to the business from selling its output.
+
+For the sake of simplicity we will assume &mdash; initially at lest &mdash; that companies can always invest in capital equipment and by doing so increase the value of their output and their wages. In our models, as currently constructed, the motivation for this only arises at or near full employment.
