@@ -1,5 +1,7 @@
 ## What is MicroSim? ##
 
+_This Wiki is a 'work in progress', and is consequently not only incomplete but also, no doubt, incorrect or inaccurate in places_.
+
 **MicroSim** is a micro-economic modelling program. It takes the ideas of SimX &mdash; essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory) &mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents.
 
 ### Motivation, History and Purpose ###
