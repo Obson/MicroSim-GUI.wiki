@@ -4,7 +4,7 @@ The first is to purchase capital equipment. By doing so it will hope to make its
 
 The second is to approach the labour market with an increased wage offer. Ignoring subjective factors (and contractual limitations) an employee currently being paid £100 will be willing to change jobs if offered, say, £110. Suppose now that the business had 10 employees each paid £100 (£1000 total) and then took on (i.e. 'poached') an extra employee at £210. The business would then have 11 employees at a total cost of £1210 (110% of £1100) &mdash; an increase of 10% per employee, and an increase in 10% in the amount of work done and therefore in the wages it can afford to pay.
 
-The comparison between the two approaches isn't exact, however, since in the first case every employee could be seen as entitled to a 10% increase in wages, while in the second only the additional employee would benefit. Further in the cold case the business ends up with 11 employees instead of 10, and no capital equipment.
+The comparison between the two approaches isn't exact, however, since in the first case every employee could be seen as entitled to a 10% increase in wages, while in the second only the additional employee would benefit. Further in the second case the business ends up with 11 employees instead of 10, and no capital equipment.
 
 We were constrained in this example by the need to keep the numbers simple. Nevertheless it seems reasonably clear that once full employment has been reached we can still invest and in doing so change both the cost of labour and the returns to the business from selling its output.
 
