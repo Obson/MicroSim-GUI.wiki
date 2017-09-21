@@ -14,7 +14,7 @@ Although simple, the MMT perspective highlights a number of aspects of sovereign
 2. A sovereign nation cannot become bankrupt in its own currency.
 3. The so-called 'National Debt' is not a liability in the sense of being a burden on current or future generations.
 
-MMT also has some striking political implications. For example, it is easy to show that 'austerity' is precisely the wrong way to deal with a recession. Further, MMT fails to show any direct link between government spending and [[inflation|Inflation]]&mdash;rather, it suggests that the limit to non-inflationary spending is primarily determined by the productive capacity of the economy.
+MMT also has some striking political implications. For example, it is easy to show that 'austerity' is precisely the wrong way to deal with a recession. Further, MMT fails to show any direct link between government spending and [[inflation|Inflation]] &mdash; rather, it suggests that the limit to non-inflationary spending is primarily determined by the productive capacity of the economy.
 
 Some time ago (2016) I wrote a computer program that modelled the structure of a sovereign economy as seen from an MMT perspective (the program was called *SimX*), and used the model to explore how a sovereign economy would behave under various conditions. The results were documented in my paper [Comprehensible Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf).
 
@@ -33,4 +33,4 @@ Households sector | Individual workers
 --                | Banks
 
 
-*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for banking.*
+*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for [[banking]|[Banking]].*
