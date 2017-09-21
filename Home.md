@@ -33,4 +33,4 @@ Households sector | Individual workers
 --                | Banks
 
 
-*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for [[banking]|[Banking]].*
+*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for [[banking|Banking]].*
