@@ -1,19 +1,19 @@
-# Government
+## Government
 
 TBD...
 
-# Firms
+## Firms
 
 TBD...
 
-## Government-owned Businesses
+### Government-owned Businesses
 
 TBD...
 
-# Workers
+## Workers
 
 TBD...
 
-# Banking
+## Banking
 
 TBD...
