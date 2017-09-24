@@ -1,4 +1,4 @@
-If a business wishes to expand (because, for example, it has funds to spare) the obvious way to do it is to hire more employees &mdash; and this is the default procedure. However, when there is full employment this may no longer be possible. In this case, unless the business wishes to maintain a cash surplus, it may distribute the funds as bonuses or dividends. If it still wishes to expand there are two ways it could do so, which we will see are equivalent.
+If a business wishes to expand (because, for example, it has funds to spare) the obvious way to do it is to hire more employees &mdash; and this is the default procedure. However, when there is full employment this may no longer be possible. In this case, unless the business wishes to maintain a cash surplus, it may distribute the funds as bonuses or dividends. If it still wishes to expand there are a few ways it could do so, which we will see are related.
 
 The first is to purchase capital equipment. By doing so it will hope to make its employees more productive &mdash; let's say 10% more productive. In which case its output will increase by 10% and this should be reflected in a 10% increase in the wages it pays.
 
@@ -7,6 +7,8 @@ The second is to approach the labour market with an increased wage offer. Ignori
 The comparison between the two approaches isn't exact, however, since in the first case every employee could be seen as entitled to a 10% increase in wages, while in the second only the additional employee would benefit. Further in the second case the business ends up with 11 employees instead of 10, and no capital equipment.
 
 We were constrained in this example by the need to keep the numbers simple. Nevertheless it seems reasonably clear that once full employment has been reached we can still invest and in doing so change both the cost of labour and the returns to the business from selling its output.
+
+A third approach is to purchase advertising. This is almost indistinguishable fro purchasing capital equipment, but it has the additional effect of making a businesses products more attractive. Since this strategy, if successful, will increase demand, it will only make sense when there are unemployed workers that can be hired, or combined with capital expenditure. We will explore this in more detail later.
 
 ## Productivity
 
