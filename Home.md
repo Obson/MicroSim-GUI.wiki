@@ -16,7 +16,7 @@ Although simple, the MMT perspective highlights a number of aspects of sovereign
 
 MMT also has some striking political implications. For example, it is easy to show that 'austerity' is precisely the wrong way to deal with a recession. Further, MMT fails to show any direct causal link between government spending and [[inflation|Inflation]] &mdash; rather, it suggests that the limit to non-inflationary spending is primarily determined by the productive capacity of the economy.
 
-Some time ago (2016) I wrote a computer program that modelled the structure of a sovereign economy as seen from an MMT perspective (the program was called *SimX*), and used the model to explore how a sovereign economy would behave under various conditions. The results were documented in my paper [Comprehensible Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf).
+Some time ago (2016) I wrote a computer program that modelled the structure of a sovereign economy as seen from an MMT perspective (the program was called *SimX*), and used the model to explore how a sovereign economy would behave under various conditions. The results were documented in my paper [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf).
 
 However, it was evident that while MMT is a powerful tool in the description and analysis of an economy at the macro level, it has little to say at the micro level: it is concerned with wealth creation, not wealth distribution.
 
