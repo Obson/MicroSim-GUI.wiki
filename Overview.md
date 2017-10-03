@@ -85,4 +85,7 @@ The sum total of the balances held by workers at any give period is the 'domesti
 
 ## Banks
 
-TBD...
+Banks have two functions:
+
+* to advance loans
+* to collect interest on loans previously advanced.
