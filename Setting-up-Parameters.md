@@ -1,4 +1,4 @@
-> *IMPORTANT: There have been significant changes since this section was written and it is now out of date.*
+> **IMPORTANT: There have been significant changes since this section was written and it is now out of date.**
 
 ## The Standard Model
 
