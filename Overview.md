@@ -36,7 +36,7 @@ The Government's balance is the negative of the National Debt.
 For MicroSim's purposes the functions of a firm are:
 
 * recruiting (hiring) and firing workers
-* paying wages to its employees
+* paying wages to its employees (and other costs)
 * paying bonuses to its employees (and dividends to its shareholders)
 * purchasing equipment (and advertising) to improve its competitiveness
 * selling its products and services
@@ -55,7 +55,7 @@ It follows that the size of government-owned business (rather confusingly termed
 
 The functions of government-owned business therefore differ from those of private businesses, as follows:
 
-* requesting funds from the government in order to pay its employees
+* requesting funds from the government in order to pay its employees wages (and other costs)
 * paying wages to its employees
 
 ## Workers
