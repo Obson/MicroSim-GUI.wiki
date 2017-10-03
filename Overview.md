@@ -10,7 +10,7 @@ The agents that go to make up a model are:
 * private firms
 * workers
 
-There are three 'measurables' in any model: time (in periods), balances (in currency units), and flows or transfers (in currency units per period). The 'actions', balances and transfers associated with each agent are described below.
+There are three 'measurables' in any model: time (in periods), balances (in currency units), and flows or transfers (in currency units per period). The 'actions', balances and transfers associated with each type of agent are described below.
 
 ## Government
 
