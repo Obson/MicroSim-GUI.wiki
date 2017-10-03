@@ -71,7 +71,15 @@ Government-owned business cannot be led by market demand since it does not sell 
 
 ## Workers
 
-Workers are recruited by private businesses as needed, in response to orders (i.e. purchases made from the business). The exception to this is government-owned business, which is allocated a fixed number of employees at the start and from then on neither hires nor fires.  
+Workers are recruited by private businesses as needed, in response to orders (i.e. purchases made from the business) with the exception of employees of government-owned business &mdash; which are pre-allocated at the start. All workers have the following functions:
+
+* being hired, fired, or neither (economically inactive)
+* while employed, to receive wages from the employer once per period
+* while active but unemployed (i.e. fired), to receive welfare benefits from the government once per period
+* while employed, to pay income tax
+* to spend a certain amount each period on consumption, this amount being paid to private businesses
+
+The sum total of the balances held by workers at any give period is the 'domestic sector balance' for that period. 
 
 ## Banks
 
