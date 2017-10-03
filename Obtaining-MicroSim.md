@@ -16,7 +16,7 @@ No plans at present.
 
 ### MacOS ###
 
-An installable application bundle for OSX (a DMG file) is available on request. GitHub doesn't allow direct messaging, so just [[open an issue|https://github.com/Obson/MicroSim-GUI/issues]] containing your query and I'll get back to you. Alternatively [[clone the source|https://github.com/Obson/MicroSim-GUI]] and build it yourself.
+An installable application bundle for OSX (a DMG file) is available on request. Email me at david AT cowlstreetpress.co.uk and I'll tell you how to get it.
 
 ### Windows, Linux, Other ###
 
