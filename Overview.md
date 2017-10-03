@@ -57,7 +57,7 @@ Since government-owned businesses are not in competition with one another we can
 
 It follows that the size of government-owned business (rather confusingly termed the 'public sector', as in Public Sector Borrowing Requirement) relative to that of the economy as a whole is crucial. We assume therefore that rather than relying on market forces a government will determine the size of this sector 'exogenously', and we model this by setting it up with the requisite number of employees, and removing the hiring and firing functions.
 
-The functions of government-owned business therefore differ from those of private businesses, as follows:
+The functions of government-owned business therefore differ from those of private businesses. They are just:
 
 * requesting funds from the government in order to pay its employees wages (and other costs)
 * paying wages to its employees
