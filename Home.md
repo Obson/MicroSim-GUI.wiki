@@ -22,15 +22,6 @@ However, it was evident that while MMT is a powerful tool in the description and
 
 It can be argued that there is little point in producing wealth if it only accrues to the already wealthy, and that the huge disparities in wealth that are the norm in many advanced capitalist societies are absurd, or even obscene. Accordingly, I decided to take the principles of MMT and to incorporate them into a 'value-free' economic model that would function at a much finer-grained &mdash; i.e. micro &mdash; level. Rather than simply representing interactions between sectors, it would represent interactions between the individual agents that make up those sectors. It might then be possible to explore some of the drivers and causes of inequality, and perhaps even to get some ideas as to how it might be reduced. 
 
-The following table shows how the two approaches relate.
+## Getting Started ##
 
-SimX              |    MicroSim
-:-----:           |    :----:
-Macro level       | Micro level
-Government sector | The Government
-Producers sector  | Individual businesses
-Households sector | Individual workers
---                | Banks
-
-
-*Note that for the sake of simplicity SimX did not model banking or foreign trade. In its current form MicroSim doesn't attempt to deal with foreign trade either (though I hope to add it later), but it does allow for [[banking|Banking]].*
+Possibly the best way to find out what can be done with MicroSim is to follow through a simple case study.
