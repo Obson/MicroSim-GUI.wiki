@@ -14,7 +14,7 @@ There are three 'measurables' in any model: time (in periods), balances (in curr
 
 There is one and only one government in a model. The current version of MicroSim (version 0.1.6, at time of writing) assumes the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, and a later version will probably remove these limitations.
 
-The Government is assumed for our purposes to incorporate the Treasury. Consequently the Government (via the Treasury) creates all the money that is created. See any authority on Modern Money Theory, aka MMT, (e.g. [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf) for a fuller explanation of this.
+The Government is assumed for our purposes to incorporate the Treasury. Consequently the Government (via the Treasury) creates all the money that is created. See any source on Modern Money Theory, aka MMT, (e.g. [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf)) for a fuller explanation of this.
 
 The Government does not have to do very much in our models, though what it does is crucial, namely:
 
@@ -23,7 +23,7 @@ The Government does not have to do very much in our models, though what it does 
 * paying for 'procurements' (goods and services purchased on behalf of the community from private businesses
 * paying benefits to unemployed workers
 
-Although we say that the Government 'receives' taxes it does not do anything with them. If this runs counter to your ideas, you should definitely read up on Modern Money Theory. However, the Government does keep track of the difference between its receipts and its payments. This difference is called a 'deficit' or a 'surplus' depending on whether expenditures are greater than receipts or vice versa. The cumulative deficit/surplus is called the 'National Debt' &mdash; for historical reasons, although it is not actually owed to anyone and is therefore not really a debt.
+Although we say that the Government 'receives' taxes it does not do anything with them. If this runs counter to your ideas, you should definitely read up on [Modern Money Theory](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf). However, the Government does keep track of the difference between its receipts and its payments. This difference is called a 'deficit' or a 'surplus' depending on whether expenditures are greater than receipts or vice versa. The cumulative deficit/surplus is called the 'National Debt' &mdash; for historical reasons, although it is not actually owed to anyone and is therefore not really a debt.
 
 Conventionally the Government will aim to turn the National Debt into a real debt by 'borrowing' from the financial sector (by selling 'bonds'). At present we do not model the financial sector so this aspect is missing from the model. In practice it makes no significant difference to anything else other than that the Government will have to pay rather more in bond yields than it would if it borrowed from the Central Bank (which is disallowed in the UK) or didn't borrow at all. This means that the National Debt calculated by a MicroSim model will generally be an under-estimate. This will be corrected in a later version.
 
