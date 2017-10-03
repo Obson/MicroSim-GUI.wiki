@@ -1,4 +1,6 @@
-MicroSim allows you to build, edit, and observe micro-economic 'models'. Each model will have a number of components (or 'agents'), aspects of whose behaviour you can determine by setting up 'parameters'. You then run the model for a certain number of 'periods' and can show the results on a graph.
+MicroSim allows you to build, edit, and observe micro-economic 'models'.
+
+A model is an idealised and simplified computer representation of the real-world economy of any sovereign state. Each model will have a number of components (or 'agents'), aspects of whose behaviour you can determine by setting up 'parameters'. You then run the model for a certain number of 'periods' and can show the results on a graph.
 
 The agents that go to make up a model are:
 
