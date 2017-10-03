@@ -14,7 +14,7 @@ There are three 'measurables' in any model: time (in periods), balances (in curr
 
 There is one and only one government in a model. The current version of MicroSim (version 0.1.6, at time of writing) assumes the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, and a later version will probably remove these limitations.
 
-The Government is assumed for our purposes to incorporate the Treasury. Consequently the Government (via the Treasury) creates all the money that is created. (See any authority on Modern Money Theory, aka MMT, for a fuller explanation of this.)
+The Government is assumed for our purposes to incorporate the Treasury. Consequently the Government (via the Treasury) creates all the money that is created. See any authority on Modern Money Theory, aka MMT, (e.g. [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf) for a fuller explanation of this.
 
 The Government does not have to do very much in our models, though what it does is crucial, namely:
 
