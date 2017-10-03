@@ -63,11 +63,15 @@ The functions of government-owned business therefore differ from those of privat
 
 * requesting funds from the government in order to pay its employees wages (and other costs)
 * paying wages to its employees
-* paying pre-tax deductions from wages to Gevernment 
+* paying pre-tax deductions from wages to Government 
+
+Government-owned business cannot be led by market demand since it does not sell its product. Instead it is allocated a fixed number of employees at the start and from then on neither hires nor fires.
+
+> It is possible for a government-owned business to be demand-led if it has a product to sell. An example might be a nationalised railway. At present MicroSim doesn't allow for hybrid businesses like this, but a future version will.
 
 ## Workers
 
-Workers are recruited by private businesses.  
+Workers are recruited by private businesses as needed, in response to orders (i.e. purchases made from the business). The exception to this is government-owned business, which is allocated a fixed number of employees at the start and from then on neither hires nor fires.  
 
 ## Banks
 
