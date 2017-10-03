@@ -42,6 +42,8 @@ For MicroSim's purposes the functions of a firm are:
 * selling its products and services
 * paying sales tax to the Government
 * paying pre-tax deductions to the Government
+* borrowing money where necessary to pay wages (and other costs)
+* paying interest on loans
 
 > MicroSim does not currently model dividends, shareholdings, or advertising.
 
