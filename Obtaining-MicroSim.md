@@ -16,7 +16,7 @@ No plans at present.
 
 ### MacOS ###
 
-An installable application bundle for OSX (a DMG file) is available on request. Email me at david AT cowlstreetpress.co.uk and I'll tell you how to get it.
+An installable application bundle for OSX (a DMG file) is available on request. Email me at david AT cowlstreetpress.co.uk with MICROSIM DMG in the subject line and I'll tell you how to get it.
 
 ### Windows, Linux, Other ###
 
