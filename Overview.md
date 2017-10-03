@@ -8,7 +8,7 @@ The agents that go to make up a model are:
 * private firms
 * workers
 
-There are three 'measurables' in any model: time (in periods), balances (in currency units), and flows or transfers (in currency units per period). The 'actions' associated with each agent are described below.
+There are three 'measurables' in any model: time (in periods), balances (in currency units), and flows or transfers (in currency units per period). The 'actions', balances and transfers associated with each agent are described below.
 
 ## Government
 
@@ -26,6 +26,8 @@ The Government does not have to do very much in our models, though what it does 
 Although we say that the Government 'receives' taxes it does not do anything with them. If this runs counter to your ideas, you should definitely read up on Modern Money Theory. However, the Government does keep track of the difference between its receipts and its payments. This difference is called a 'deficit' or a 'surplus' depending on whether expenditures are greater than receipts or vice versa. The cumulative deficit/surplus is called the 'National Debt' &mdash; for historical reasons, although it is not actually owed to anyone and is therefore not really a debt.
 
 Conventionally the Government will aim to turn the National Debt into a real debt by 'borrowing' from the financial sector (by selling 'bonds'). At present we do not model the financial sector so this aspect is missing from the model. In practice it makes no significant difference to anything else other than that the Government will have to pay rather more in bond yields than it would if it borrowed from the Central Bank (which is disallowed in the UK) or didn't borrow at all. This means that the National Debt calculated by a MicroSim model will generally be an under-estimate. This will be corrected in a later version.
+
+The Government's balance is the negative of the National Debt.
 
 ## Firms
 
