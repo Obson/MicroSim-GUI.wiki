@@ -20,7 +20,7 @@ The Government is assumed for our purposes to incorporate the Treasury. Conseque
 
 The Government does not have to do very much in our models, though what it does is crucial, namely:
 
-* paying 'public-sector' (i.e. civil service, NHS, armed services, etc) wages
+* financing the payment of 'public-sector' (i.e. civil service, NHS, armed services, etc) wages
 * receiving taxes and pre-tax deductions
 * paying for 'procurements' (goods and services purchased on behalf of the community from private businesses
 * paying benefits to unemployed workers
@@ -33,7 +33,7 @@ The Government's balance is the negative of the National Debt.
 
 ## Firms
 
-For MicroSim's purposes the functions of a firme:
+For MicroSim's purposes the functions of a firm are:
 
 * recruiting (hiring) and firing workers
 * paying wages to its employees
@@ -49,7 +49,14 @@ The sum of the balances of all the firms in a model make up the 'business sector
 
 ### Government-owned Businesses
 
-TBD...
+Since government-owned businesses are not in competition with one another we can safely treat them as if they were all one business. Further they do not, although they could, sell their products and services. This means that the wages paid to their employees must be spent on purchases from private firms, and this becomes a major driver of economic activity. 
+
+It follows that the size of government-owned business (rather confusingly termed the 'public sector', as in Public Sector Borrowing Requirement) relative to that of the economy as a whole is crucial. We assume therefore that rather than relying on market forces a government will determine the size of this sector 'exogenously', and we model this by setting it up with the requisite number of employees, and removing the hiring and firing functions.
+
+The functions of government-owned business therefore differ from those of private businesses, as follows:
+
+* requesting funds from the government in order to pay its employees
+* paying wages to its employees
 
 ## Workers
 
