@@ -33,7 +33,7 @@ The Government's balance is the negative of the National Debt.
 
 ## Firms
 
-The functions of a firm that we are interested in are:
+The functions of a firm, that we are interested in are:
 
 * recruiting (hiring) and firing workers
 * paying wages to its employees
@@ -45,7 +45,7 @@ The functions of a firm that we are interested in are:
 
 > MicroSim does not currently model dividends, shareholdings, or advertising.
 
-
+The sum of the balances of all the firms in a model make up the 'business sector balance'.
 
 ### Government-owned Businesses
 
