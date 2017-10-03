@@ -69,6 +69,8 @@ Government-owned business cannot be led by market demand since it does not sell 
 
 > It is possible for a government-owned business to be demand-led if it has a product to sell. An example might be a nationalised railway. At present MicroSim doesn't allow for hybrid businesses like this, but a future version will.
 
+This mechanism naturally leads to business expansion (and consequently economic expansion) as workers in the nationalised industries spend their wages on purchases from private industries. Other drivers are government procurement and borrowing (by private businesses) from banks caused by variation in demand.
+
 ## Workers
 
 Workers are recruited by private businesses as needed, in response to orders (i.e. purchases made from the business) with the exception of employees of government-owned business &mdash; which are pre-allocated at the start. All workers have the following functions:
