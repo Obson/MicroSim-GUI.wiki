@@ -49,6 +49,8 @@ For MicroSim's purposes the functions of a firm are:
 
 > MicroSim does not currently model dividends, shareholdings, or advertising.
 
+Businesses (i.e. firms) are essentially demand-led in a MicroSim model &mdash; that is, they recruit workers in order to enable them to fulfil existing orders. They then maintain a sufficient balance to enable them to continue to support the employees they have taken on should the number of order drop. If there is a sustained or extreme drop to the point where they are unable to pay their employees they will either fire some of them or apply for a bank loan (which may or may not be successful).
+
 The sum of the balances of all the firms in a model make up the 'business sector balance'.
 
 ### Government-owned Businesses
@@ -61,10 +63,11 @@ The functions of government-owned business therefore differ from those of privat
 
 * requesting funds from the government in order to pay its employees wages (and other costs)
 * paying wages to its employees
+* paying pre-tax deductions from wages to Gevernment 
 
 ## Workers
 
-TBD...
+Workers are recruited by private businesses.  
 
 ## Banks
 
