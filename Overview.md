@@ -89,3 +89,5 @@ Banks have two functions:
 
 * to advance loans
 * to collect interest on loans previously advanced.
+
+A probability function determines whether any given loan request will be accepted.
