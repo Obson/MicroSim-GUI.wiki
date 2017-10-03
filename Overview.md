@@ -43,7 +43,7 @@ The functions of a firm that we are interested in are:
 * paying sales tax to the Government
 * paying pre-tax deductions to the Government
 
-MicroSim does not currently model dividends, shareholdings, or advertising.
+> MicroSim does not currently model dividends, shareholdings, or advertising.
 
 
 
