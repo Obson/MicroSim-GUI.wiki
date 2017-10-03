@@ -33,7 +33,7 @@ The Government's balance is the negative of the National Debt.
 
 ## Firms
 
-The functions of a firm, that we are interested in are:
+For MicroSim's purposes the functions of a firme:
 
 * recruiting (hiring) and firing workers
 * paying wages to its employees
