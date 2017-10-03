@@ -24,4 +24,4 @@ It can be argued that there is little point in producing wealth if it only accru
 
 ## Getting Started ##
 
-Possibly the best way to find out what can be done with MicroSim is to follow through a simple [[case study|Case Study]].
+Possibly the best way to find out what can be done with MicroSim is to start by reading [[the Overview|Overview]] and then [[the Case Study section|Case Study]].
