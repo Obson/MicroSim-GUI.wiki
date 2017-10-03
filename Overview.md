@@ -33,7 +33,19 @@ The Government's balance is the negative of the National Debt.
 
 ## Firms
 
-TBD...
+The functions of a firm that we are interested in are:
+
+* recruiting (hiring) and firing workers
+* paying wages to its employees
+* paying bonuses to its employees (and dividends to its shareholders)
+* purchasing equipment (and advertising) to improve its competitiveness
+* selling its products and services
+* paying sales tax to the Government
+* paying pre-tax deductions to the Government
+
+MicroSim does not currently model dividends, shareholdings, or advertising.
+
+
 
 ### Government-owned Businesses
 
