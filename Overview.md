@@ -29,6 +29,8 @@ Although we say that the Government 'receives' taxes it does not do anything wit
 
 > Conventionally the Government will aim to turn the National Debt into a real debt by 'borrowing' from the financial sector (by selling 'bonds'). At present we do not model the financial sector so this aspect is missing from the model. In practice it makes no significant difference to anything else other than that the Government will have to pay rather more in bond yields than it would if it borrowed from the Central Bank (which is disallowed in the UK) or didn't borrow at all. This means that the National Debt calculated by a MicroSim model will generally be an under-estimate. This will be corrected in a later version.
 
+> It is, of course, in the interests (literally) of the financial sector to buy bonds from the government as they get a better return than they would from a straightforward bank deposit, with a 100% guarantee that they will receive the promised yield. In a sense you cud say the government is helping to finance the financial sector, which includes many pension funds. 
+
 The Government's balance is the negative of the National Debt.
 
 ## Firms
