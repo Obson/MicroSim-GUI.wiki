@@ -8,7 +8,7 @@ The comparison between the two approaches isn't exact, however, since in the fir
 
 We were constrained in this example by the need to keep the numbers simple. Nevertheless it seems reasonably clear that once full employment has been reached we can still invest and in doing so change both the cost of labour and the returns to the business from selling its output.
 
-A third approach is to purchase advertising. This is almost indistinguishable from purchasing capital equipment, but it has the additional effect of making a businesses products more attractive. Since this strategy, if successful, will increase demand, it will only make sense when there are unemployed workers that can be hired, or combined with capital expenditure. We will explore this in more detail later.
+A third approach is to purchase advertising. This is almost indistinguishable from purchasing capital equipment, but it has the additional effect of making a business's products more attractive. Since this strategy, if successful, will increase demand, it will only make sense when there are unemployed workers that can be hired, or combined with capital expenditure. We will explore this in more detail later.
 
 ## Productivity
 
