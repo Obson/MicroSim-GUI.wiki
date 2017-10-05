@@ -9,3 +9,9 @@ Just enter a name for the model (e.g. "My First Model") and any notes you feel l
 Once you've created a model it will be automatically added to the list so you can import its parameters into yet another model. This enables you to create, say, a set of similar models so you can quickly compare them.
 
 If you click Cancel instead of OK you'll need to create a model by clicking the 'New' button at the bottom left of the main 'window'.
+
+When you do click OK you will see the Parameter Setup 'wizard':
+
+![Parameter Setup Wizard](http://obson.net/wp-content/uploads/2017/10/default-parameters.jpeg)
+
+This is a very important tool and we'll be coming back to it shortly, but for now just click 'Done'.
