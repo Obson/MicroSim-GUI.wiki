@@ -1,3 +1,3 @@
-If you haven't already done so I recommend that you first read the [[Overview page|Overview]].
+If you haven't already done so I recommend that you first read the [[Overview page|Overview]]. If you have you'll know roughly what, in MicroSim terms, is meant by the term 'model'.
 
 ...
