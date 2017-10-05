@@ -4,4 +4,4 @@ If you haven't already done so I recommend that you first read the [[Overview pa
 
 ![New Model Info Box](http://obson.net/wp-content/uploads/2017/10/new-model.jpeg)
 
-<img src="http://obson.net/wp-content/uploads/2017/10/new-model.jpeg" alt="New Model info box" width="200" height="auto"/>
+<img src="http://obson.net/wp-content/uploads/2017/10/new-model.jpeg" alt="New Model info box" width="400" height="auto"/>
