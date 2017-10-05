@@ -14,4 +14,4 @@ When you do click OK you will see the Parameter Setup 'wizard':
 
 ![Parameter Setup Wizard](http://obson.net/wp-content/uploads/2017/10/default-parameters.jpeg)
 
-This is a very important tool and we'll be coming back to it shortly, but for now just click 'Done'.
+This is a very important tool and we'll shortly be looking at it in detail, but for now just click 'Done' so that MicroSim will use these parameters to create your first model.
