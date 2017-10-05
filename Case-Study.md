@@ -6,4 +6,6 @@ If you haven't already done so I recommend that you first read the [[Overview pa
 
 Just enter a name for the model (e.g. "My First Model") and any notes you feel like adding, and click OK. Before you, just notice that you'll be importing parameters from the Standard Model. There's nothing particularly special about the Standard Model; it's just provided so you have something to work with before you've set up any models of your own, and as a reference point when you have.
 
-Once you've created a model it will be automatically added to the list so you can import its parameters into yet another model. This enables you to create, say, a set of similar models so you can quickly compare them. 
+Once you've created a model it will be automatically added to the list so you can import its parameters into yet another model. This enables you to create, say, a set of similar models so you can quickly compare them.
+
+If you click Cancel instead of OK you'll need to create a model by clicking the 'New' button at the bottom left of the main 'window'.
