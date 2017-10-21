@@ -1,4 +1,4 @@
-_This Wiki is a 'work in progress', and is consequently not only incomplete but also, no doubt, incorrect or inaccurate in places_.
+_This Wiki is a 'work in progress', and is consequently not only incomplete but also, no doubt, incorrect or inaccurate in places_. Note also that the application is now called Obson, not MicroSim.
 
 ## What is MicroSim? ##
 
