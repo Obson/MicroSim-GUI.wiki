@@ -10,15 +10,15 @@ Inflation may be easy to define, but in the real world it is difficult to measur
 
 ## Modelling Inflation
 
-MicroSim has, with one important exception, no concept of prices. It is assumed that when someone makes a purchase  (in MicroSim terms, when a worker pays a firm) they get what they pay for &mdash; the value of the goods is assumed to equal their cost. The question of inflation doesn't arise, because we are not concerned with what the money is spent on, or its price.
+Obson has, with one important exception, no concept of prices. It is assumed that when someone makes a purchase  (in Obson's terms, when a worker pays a firm) they get what they pay for &mdash; the value of the goods is assumed to equal their cost. The question of inflation doesn't arise, because we are not concerned with what the money is spent on, or its price.
 
-The crucial exception to this is the cost of labour. MicroSim uses a standard (but user-modifiable) *unit labour cost*. This represents a rather subtle concept, the intrinsic value of a standard unit of labour over a unit period of time.
+The crucial exception to this is the cost of labour. Obson uses a standard (but user-modifiable) *unit labour cost*. This represents a rather subtle concept, the intrinsic value of a standard unit of labour over a unit period of time.
 
 Now, labour isn't always easy to come by. To take the (theoretical) extreme case, if 100% of the population is already employed the only way a business can recruit more staff is by persuading the employees of other businesses to change employers. Unless an employee is unhappy in his present position (and MicroSim doesn't model unhappiness) he will only change employers if the new employer offers more money.
 
 But we are assuming the reason for this change is simply that there are no other potential employees available, not that the employee's labour is inherently worth more than the standard unit labour cost. Let's suppose the employee requires a 20% increase to change jobs; then the employer is paying 120% of the standard unit labour cost for 100% of the standard unit of labour. If this were to happen generally it would mean that, as far as labour is concerned anyway, the level of inflation was 20%.
 
-In MicroSim terms then we can treat inflation as an increase in the cost of labour, given by actual unit labour cost divided by standard unit labour cost (generally converted to a percentage increase or decrease for discussion or commentary purposes).
+In Obson's terms then we can treat inflation as an increase in the cost of labour, given by actual unit labour cost divided by standard unit labour cost (generally converted to a percentage increase or decrease for discussion or commentary purposes).
 
 > An implication of this is that it makes sense to set the 'unit labour cost' to something convenient. Accordingly the default value in MicroSim is 100, so that an increase (or decrease) can be read off directly as a percentage.
 
