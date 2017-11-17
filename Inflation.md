@@ -14,13 +14,13 @@ Obson has, with one important exception, no concept of prices. It is assumed tha
 
 The crucial exception to this is the cost of labour. Obson uses a standard (but user-modifiable) *unit labour cost*. This represents a rather subtle concept, the intrinsic value of a standard unit of labour over a unit period of time.
 
-Now, labour isn't always easy to come by. To take the (theoretical) extreme case, if 100% of the population is already employed the only way a business can recruit more staff is by persuading the employees of other businesses to change employers. Unless an employee is unhappy in his present position (and MicroSim doesn't model unhappiness) he will only change employers if the new employer offers more money.
+Now, labour isn't always easy to come by. To take the (theoretical) extreme case, if 100% of the population is already employed the only way a business can recruit more staff is by persuading the employees of other businesses to change employers. Unless an employee is unhappy in his present position (and Obson doesn't model unhappiness) he will only change employers if the new employer offers more money.
 
 But we are assuming the reason for this change is simply that there are no other potential employees available, not that the employee's labour is inherently worth more than the standard unit labour cost. Let's suppose the employee requires a 20% increase to change jobs; then the employer is paying 120% of the standard unit labour cost for 100% of the standard unit of labour. If this were to happen generally it would mean that, as far as labour is concerned anyway, the level of inflation was 20%.
 
 In Obson's terms then we can treat inflation as an increase in the cost of labour, given by actual unit labour cost divided by standard unit labour cost (generally converted to a percentage increase or decrease for discussion or commentary purposes).
 
-> An implication of this is that it makes sense to set the 'unit labour cost' to something convenient. Accordingly the default value in MicroSim is 100, so that an increase (or decrease) can be read off directly as a percentage.
+> An implication of this is that it makes sense to set the 'unit labour cost' to something convenient. Accordingly the default value in Obson is 100, so that an increase (or decrease) can be read off directly as a percentage.
 
 ### Runaway inflation
 
