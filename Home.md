@@ -1,8 +1,8 @@
 _This Wiki is a 'work in progress', and is consequently not only incomplete but also, no doubt, incorrect or inaccurate in places. Note also that the application is now called Obson, not MicroSim._
 
-## What is MicroSim? ##
+## What is Obson? ##
 
-**MicroSim** is a micro-economic modelling program. It takes the ideas of SimX &mdash; essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory) &mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents. (See [[Overview|Overview]] for more information.)
+**Obson** is a micro-economic modelling program. It takes the ideas of SimX &mdash; essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory) &mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents. (See [[Overview|Overview]] for more information.)
 
 ### Motivation, History and Purpose ###
 
@@ -24,4 +24,4 @@ It can be argued that there is little point in producing wealth if it only accru
 
 ## Getting Started ##
 
-Possibly the best way to find out what can be done with MicroSim is to start by reading [[the Overview|Overview]] and then [[the Case Study section|Case Study]].
+Possibly the best way to find out what can be done with Obson is to start by reading [[the Overview|Overview]] and then [[the Case Study section|Case Study]].
