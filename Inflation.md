@@ -1,8 +1,8 @@
 ## Definitions
 
-**Inflation** can be defined as a decrease in the purchasing power of money, or conversely as an increase in the aggregate cost of goods and services. It is conventionally given as an additive percentage, so for example 5% inflation is taken to mean that any given quantity of goods and services (often referred to as a *basket*) would cost 105% of their pre-inflation price. 
+**Price Inflation** can be defined as a decrease in the purchasing power of money, or conversely as an increase in the aggregate cost of goods and services. It is conventionally given as an additive percentage, so for example 5% inflation is taken to mean that any given quantity of goods and services (often referred to as a *basket*) would cost 105% of their pre-inflation price. 
 
-**Deflation** is the inverse of inflation &mdash; i.e. an increase in the purchasing power of money. In practice (and for our purposes) it may be more convenient to talk in terms of negative inflation rather than deflation. Adopting this convention we can say that 5% deflation is the same as -5% inflation and accordingly a basket would cost 95% of its original price.
+**Price Deflation** is the inverse of inflation &mdash; i.e. an increase in the purchasing power of money. In practice (and for our purposes) it may be more convenient to talk in terms of negative inflation rather than deflation. Adopting this convention we can say that 5% deflation is the same as -5% inflation and accordingly a basket would cost 95% of its original price.
 
 ## Measurement
 
