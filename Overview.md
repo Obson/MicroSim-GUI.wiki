@@ -1,4 +1,4 @@
-MicroSim allows you to build, edit, and observe micro-economic 'models'.
+Obson allows you to build, edit, and observe micro-economic 'models'.
 
 A model is an idealised and simplified computer representation of the real-world economy of any sovereign state. Each model will have a number of components (or 'agents'), aspects of whose behaviour you can determine by setting up 'parameters'. You then run the model for a certain number of 'periods' and can show the results on a graph.
 
@@ -14,7 +14,7 @@ There are three 'measurables' in any model: time (in periods), balances (in curr
 
 ## Government
 
-There is one and only one government in a model. The current version of MicroSim (version 0.1.6, at time of writing) assumes the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, and a later version will probably remove these limitations.
+There is one and only one government in a model. The current version of Obson (version 0.1.13, at time of writing) assumes the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, and a later version will probably remove these limitations.
 
 The Government is assumed for our purposes to incorporate the Treasury. Consequently the Government (via the Treasury) creates all the money that is created. See any source on Modern Money Theory, aka MMT, (e.g. [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf)) for a fuller explanation of this.
 
@@ -47,7 +47,7 @@ For MicroSim's purposes the functions of a firm are:
 * borrowing money where necessary to pay wages (and other costs)
 * paying interest on loans
 
-> MicroSim does not currently model dividends, shareholdings, or advertising.
+> Obson does not currently model dividends, shareholdings, or advertising.
 
 Businesses (i.e. firms) are essentially demand-led in a MicroSim model &mdash; that is, they recruit workers in order to enable them to fulfil existing orders. They then maintain a sufficient balance to enable them to continue to support the employees they have taken on should the number of order drop. If there is a sustained or extreme drop to the point where they are unable to pay their employees they will either fire some of them or apply for a bank loan (which may or may not be successful).
 
