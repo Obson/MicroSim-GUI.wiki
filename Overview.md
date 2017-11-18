@@ -27,7 +27,7 @@ The Government does not have to do very much in our models, though what it does 
 
 Although we say that the Government 'receives' taxes it does not do anything with them. If this runs counter to your ideas, you should definitely read up on [Modern Money Theory](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf). However, the Government does keep track of the difference between its receipts and its payments. This difference is called a 'deficit' or a 'surplus' depending on whether expenditures are greater than receipts or vice versa. The cumulative deficit/surplus is called the 'National Debt' &mdash; for historical reasons, although it is not actually owed to anyone and is therefore not really a debt.
 
-> Conventionally the Government will aim to turn the National Debt into a real debt by 'borrowing' from the financial sector (by selling 'bonds'). At present we do not model the financial sector so this aspect is missing from the model. In practice it makes no significant difference to anything else other than that the Government will have to pay rather more in bond yields than it would if it borrowed from the Central Bank (which is disallowed in the UK) or didn't borrow at all. This means that the National Debt calculated by a MicroSim model will generally be an under-estimate. This will be corrected in a later version.
+> Conventionally the Government will aim to turn the National Debt into a real debt by 'borrowing' from the financial sector (by selling 'bonds'). At present we do not model the financial sector so this aspect is missing from the model. In practice it makes no significant difference to anything else other than that the Government will have to pay rather more in bond yields than it would if it borrowed from the Central Bank (which is disallowed in the UK) or didn't borrow at all. This means that the National Debt calculated by Obson will generally be an under-estimate. This will be corrected in a later version.
 
 > It is, of course, in the interests (literally) of the financial sector to buy bonds from the government as they get a better return than they would from a straightforward bank deposit, with a 100% guarantee that they will receive the promised yield. In a sense you could say by turning the notional debt into a National Debt the government is helping to finance the financial sector, and to help pay for pensions. 
 
@@ -35,7 +35,7 @@ The Government's balance is the negative of the National Debt.
 
 ## Firms
 
-For MicroSim's purposes the functions of a firm are:
+For Obson's purposes the functions of a firm are:
 
 * recruiting (hiring) and firing workers
 * paying wages to its employees (and other costs)
@@ -49,7 +49,7 @@ For MicroSim's purposes the functions of a firm are:
 
 > Obson does not currently model dividends, shareholdings, or advertising.
 
-Businesses (i.e. firms) are essentially demand-led in a MicroSim model &mdash; that is, they recruit workers in order to enable them to fulfil existing orders. They then maintain a sufficient balance to enable them to continue to support the employees they have taken on should the number of order drop. If there is a sustained or extreme drop to the point where they are unable to pay their employees they will either fire some of them or apply for a bank loan (which may or may not be successful).
+Businesses (i.e. firms) are essentially demand-led in an Obson model &mdash; that is, they recruit workers in order to enable them to fulfil existing orders. They then maintain a sufficient balance to enable them to continue to support the employees they have taken on should the number of order drop. If there is a sustained or extreme drop to the point where they are unable to pay their employees they will either fire some of them or apply for a bank loan (which may or may not be successful).
 
 The sum of the balances of all the firms in a model make up the 'business sector balance'.
 
@@ -67,7 +67,7 @@ The functions of government-owned business therefore differ from those of privat
 
 Government-owned business cannot be led by market demand since it does not sell its product. Instead it is allocated a fixed number of employees at the start and from then on neither hires nor fires.
 
-> It is possible for a government-owned business to be demand-led if it has a product to sell. An example might be a nationalised railway. At present MicroSim doesn't allow for hybrid businesses like this, but a future version will.
+> It is possible for a government-owned business to be demand-led if it has a product to sell. An example might be a nationalised railway. At present Obson doesn't allow for hybrid businesses like this, but a future version will.
 
 This mechanism naturally leads to business expansion (and consequently economic expansion) as workers in the nationalised industries spend their wages on purchases from private industries. Other drivers are government procurement and borrowing (by private businesses) from banks caused by variation in demand.
 
