@@ -1,6 +1,6 @@
 ## Creating your first model ##
 
-_IMPORTANT: This description is now out of data. It will be updated ASAP._
+_IMPORTANT: This description is now out of date. It will be updated ASAP._
 
 If you haven't already done so I recommend that you first read the [[Overview page|Overview]]. If you have you'll know roughly what, in Obson terms, is meant by the term 'model'. Obson allows you to create, modify, and remove models, and the first thing you will need to do when you run Obson for the first time is create a model.  MicroSim provides a set of default settings known as the 'Standard Model' to get you going.
 
