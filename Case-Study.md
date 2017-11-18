@@ -28,6 +28,8 @@ Having looked at the resulting chart you might decide that this is a particularl
 
 <img src="http://obson.net/wp-content/uploads/2017/11/chart-profile.jpeg" width="400" height="auto" alt="Setting Up A Chart Profile">
 
+Click OK and the chart profile will be saved (see the Chat Profiles list) so you can select it again later.
+
 
 
 To be continued...
