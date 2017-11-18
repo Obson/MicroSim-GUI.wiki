@@ -30,6 +30,8 @@ Having looked at the resulting chart you might decide that this is a particularl
 
 Click Save and the chart profile will be saved (see the Chat Profiles list) so you can select it again later.
 
+Another useful combination is 'Business balance', 'Households balance' and 'National Debt'. Using the same technique, select all three and save as a new chart profile called 'Balances'. Now you can easily switch between the two charts by selecting their profiles.
 
 
-To be continued...
+
+More later...
