@@ -2,7 +2,9 @@ _This Wiki is a 'work in progress', and is consequently not only incomplete but 
 
 ## What is Obson? ##
 
-**Obson** is a micro-economic modelling program. It takes the ideas of SimX &mdash; essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory) &mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents. (See [[Overview|Overview]] for more information.)
+**Obson** is a micro-economic modelling program. It takes the ideas of SimX &mdash; essentially a *macro*-economic modelling system built around the sectoral analytic approach of MMT (Modern Modern Theory) &mdash; and extends them into a dynamic *micro*-economic system of interacting economic agents.
+
+[[See Overview for more information.|Overview]]
 
 ### Motivation, History and Purpose ###
 
