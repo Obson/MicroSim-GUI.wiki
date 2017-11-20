@@ -2,7 +2,7 @@
 
 **Price Inflation** can be defined as a decrease in the purchasing power of money, or conversely as an increase in the aggregate cost of goods and services. It is conventionally given as an additive percentage, so for example 5% inflation is taken to mean that any given quantity of goods and services (often referred to as a *basket*) would cost 105% of their pre-inflation price. 
 
-**Price Deflation** is the inverse of inflation &mdash; i.e. an increase in the purchasing power of money. In practice (and for our purposes) it may be more convenient to talk in terms of negative inflation rather than deflation. Adopting this convention we can say that 5% deflation is the same as -5% inflation and accordingly a basket would cost 95% of its original price.
+**Price Deflation** is the inverse of inflation&mdash;i.e. an increase in the purchasing power of money. In practice (and for our purposes) it may be more convenient to talk in terms of negative inflation rather than deflation. Adopting this convention we can say that 5% deflation is the same as -5% inflation and accordingly a basket would cost 95% of its original price.
 
 ## Measurement
 
@@ -10,7 +10,7 @@ Inflation may be easy to define, but in the real world it is difficult to measur
 
 ## Modelling Inflation
 
-Obson has, with one important exception, no concept of prices. It is assumed that when someone makes a purchase  (in Obson's terms, when a worker pays a firm) they get what they pay for &mdash; the value of the goods is assumed to equal their cost. The question of inflation doesn't arise, because we are not concerned with what the money is spent on, or its price.
+Obson has, with one important exception, no concept of prices. It is assumed that when someone makes a purchase  (in Obson's terms, when a worker pays a firm) they get what they pay for&mdash;the value of the goods is assumed to equal their cost. The question of inflation doesn't arise, because we are not concerned with what the money is spent on, or its price.
 
 The crucial exception to this is the cost of labour. Obson uses a standard (but user-modifiable) *unit labour cost*. This represents a rather subtle concept, the intrinsic value of a standard unit of labour over a unit period of time.
 
@@ -34,6 +34,6 @@ At significantly less than full employment the level of taxation can be used, al
 
 However, when there is full employment this is no longer the case. Here we find that the level of taxation required to reduce the deficit to zero is equal to the size of the government-supported sector of the economy relative to that of the economy as a whole. So if the size of the NHS, armed forces, state education, etc. is, say, 20% of tat of the whole economy the effective rate of taxation needs to be 20%. More, and the government will have a surplus; less, and it will sustain a deficit.
 
-Low levels of inflation seem to be acceptable &mdash; even beneficial &mdash; perhaps because not every aspect of an economy inflates at the same rate and so inflation in some areas may be compensated for by deflation in others. But high levels of inflation tend to be viewed with concern. As long as the rate is stable it can be factored into most transactions, but the appearance of inflation where there was none previously clearly indicates a discontinuity, or at least an acceleration, and so carries with it the threat of even higher inflation in the future.
+Low levels of inflation seem to be acceptable&mdash;even beneficial&mdash;perhaps because not every aspect of an economy inflates at the same rate and so inflation in some areas may be compensated for by deflation in others. But high levels of inflation tend to be viewed with concern. As long as the rate is stable it can be factored into most transactions, but the appearance of inflation where there was none previously clearly indicates a discontinuity, or at least an acceleration, and so carries with it the threat of even higher inflation in the future.
 
-For this reason, among others, governments and economists usually have a marked preference for very low levels of inflation, and as we have seen at full employment this mandates a taxation level at least equal to the ratio of the size of the government's part of the economy to that of the whole economy. By withdrawing from the economy funds equal to those it has put in, this prevents businesses from amassing spare funds that cannot be spent as the economy is already fully utilised. A higher level of taxation could be used to depress the economy (or as they say, "to cool it down").
+For this reason, among others, governments and economists usually have a marked preference for very low levels of inflation, and as we have seen at full employment this mandates a taxation level similar to<sup>*</sup> the ratio of the size of the government's part of the economy to that of the whole economy. By withdrawing from the economy funds equal to those it has put in, this prevents businesses from amassing spare funds that cannot be spent as the economy is already fully utilised. A higher level of taxation could be used to depress the economy (or as they say, "to cool it down").
