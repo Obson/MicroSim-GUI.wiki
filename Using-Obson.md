@@ -28,6 +28,8 @@ The large empty area is where the output from the model will appear. To see the 
 
 ![Chart 1](http://obson.net/wp-content/uploads/2017/11/chart01.jpeg)
 
+### Chart Profiles ###
+
 Having looked at the resulting chart you might decide that this is a particularly useful group of properties to look at together. To save having to select them individually you can group them into a 'chart profile'. Click the sixth icon from the top of the toolbar (when you hover over it you will see the hint 'Save chart profile') and enter a suitable name in the dialog that appears:
 
 <img src="http://obson.net/wp-content/uploads/2017/11/chart-profile.jpeg" width="400" height="auto" alt="Setting Up A Chart Profile">
