@@ -37,3 +37,6 @@ However, when there is full employment this is no longer the case. Here we find 
 Low levels of inflation seem to be acceptable&mdash;even beneficial&mdash;perhaps because not every aspect of an economy inflates at the same rate and so inflation in some areas may be compensated for by deflation in others. But high levels of inflation tend to be viewed with concern. As long as the rate is stable it can be factored into most transactions, but the appearance of inflation where there was none previously clearly indicates a discontinuity, or at least an acceleration, and so carries with it the threat of even higher inflation in the future.
 
 For this reason, among others, governments and economists usually have a marked preference for very low levels of inflation, and as we have seen at full employment this mandates a taxation level similar to<sup>*</sup> the ratio of the size of the government's part of the economy to that of the whole economy. By withdrawing from the economy funds equal to those it has put in, this prevents businesses from amassing spare funds that cannot be spent as the economy is already fully utilised. A higher level of taxation could be used to depress the economy (or as they say, "to cool it down").
+
+***
+* The correspondence isn't exact, owing to the effect of savings. 
