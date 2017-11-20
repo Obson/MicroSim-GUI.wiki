@@ -2,7 +2,7 @@
 
 ### Any platform that supports Qt ###
 
-MicroSim has been (and is being) developed in C++ using the QT framework. C++/Qt developers can get the source from [[the GitHub repository|https://github.com/Obson/MicroSim-GUI]]. 
+Obson has been (and is being) developed in C++ using the QT framework. C++/Qt developers can get the source from [[the GitHub repository|https://github.com/Obson/MicroSim-GUI]]. 
 
 ## Using An Installer ###
 
