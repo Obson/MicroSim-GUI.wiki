@@ -39,4 +39,4 @@ Low levels of inflation seem to be acceptable&mdash;even beneficial&mdash;perhap
 For this reason, among others, governments and economists usually have a marked preference for very low levels of inflation, and as we have seen at full employment this mandates a taxation level similar to<sup>*</sup> the ratio of the size of the government's part of the economy to that of the whole economy. By withdrawing from the economy funds equal to those it has put in, this prevents businesses from amassing spare funds that cannot be spent as the economy is already fully utilised. A higher level of taxation could be used to depress the economy (or as they say, "to cool it down").
 
 ***
-* The correspondence isn't exact, owing to the effect of savings. 
+\* The correspondence isn't exact, owing to the effect of savings. 
