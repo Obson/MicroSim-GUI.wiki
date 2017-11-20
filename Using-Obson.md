@@ -20,7 +20,11 @@ This is a very important tool. We'll shortly be looking at it in detail, but for
 
 ![Startup](http://obson.net/wp-content/uploads/2017/11/obson-start-screen.jpeg)
 
-As you can see, the model you just created is selected. Looking at the status bar at the bottom we can also see that this model has an equality coefficient (aka Gini coefficient) of 17% and a productivity coefficient of 116%. We'll return to these coefficients and what they mean shortly. The large empty area is where the output from the model will appear. To see the output, just select a property you are interested in by checking a box in the 'Properties' list. Try selecting 'Bonuses paid', 'Consumption' and 'Wages paid'.
+As you can see, the model you just created is selected. Looking at the status bar at the bottom we can also see that this model has an equality coefficient (aka Gini coefficient) of 17% and a productivity coefficient of 116%. We'll return to these coefficients and what they mean shortly.
+
+##Output from the Model##
+
+The large empty area is where the output from the model will appear. To see the output, just select a property you are interested in by checking a box in the 'Properties' list. Try selecting 'Bonuses paid', 'Consumption' and 'Wages paid'.
 
 ![Chart 1](http://obson.net/wp-content/uploads/2017/11/chart01.jpeg)
 
