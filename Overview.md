@@ -92,4 +92,4 @@ Banks have two functions:
 
 A probability function determines whether any given loan request will be accepted.
 
-[[Click here for Case Study|Case Study]]
+[[Click here for more information about using Obson|Using Obson]]
