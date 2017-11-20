@@ -8,7 +8,7 @@ _This Wiki is a 'work in progress', and is consequently not only incomplete but 
 
 ### Motivation, History and Purpose ###
 
-**Modern Money Theory** (AKA *MMT*, AKA *Modern Monetary Theory*) is a powerful tool for describing what goes on in a sovereign economy at the macro level. It does this by regarding the economy as consisting of financially disjoint sectors. Each sector maintains a *balance*, which may be positive or negative, and which is determined by *flows* of funds into and out of the sector.
+**Modern Money Theory** (AKA *MMT*, AKA *Modern Monetary Theory*) is a powerful tool for describing what goes on in a [[sovereign economy | Sovereign Economy Definition]] at the macro level. It does this by regarding the economy as consisting of financially disjoint sectors. Each sector maintains a *balance*, which may be positive or negative, and which is determined by *flows* of funds into and out of the sector.
 
 Although simple, the MMT perspective highlights a number of aspects of sovereign economies that are poorly understood by commentators, policy makers, and (even) many economists. Some of its most important conclusions are:
 
