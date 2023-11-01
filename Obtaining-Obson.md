@@ -8,7 +8,7 @@ Obson has been (and is being) developed in C++ using the QT framework. C++/Qt de
 
 ### MacOS ###
 
-An installable application bundle for OSX (a DMG file) is available on request. Email me at david AT cowlstreetpress.co.uk with OBSON DMG in the subject line and I'll tell you how to get it.
+An installable application bundle for OSX (a DMG file) will be available on request. Email me at davidwbrown.public AT icloud.com with OBSON DMG in the subject line and I'll tell you how to get it.
 
 ### Windows, Linux, Other ###
 
