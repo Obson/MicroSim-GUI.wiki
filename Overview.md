@@ -4,21 +4,21 @@ A model is an idealised and simplified computer representation of the real-world
 
 The agents that go to make up a model are:
 
+* domains
 * the government
-* government-owned business
 * banks
 * private firms
 * workers
 
 There are three 'measurables' in any model: time (in periods), balances (in currency units), and flows or transfers (in currency units per period). The 'actions', balances and transfers associated with each type of agent are described below.
 
-## Government
+## Domains and Government
 
-There is one and only one government in a model. The current version of Obson assumes the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, and a later version will probably remove these limitations.
+There is one and only one government in a domain. The original version of Obson assumed the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, I am currently in the process of extending Obson to allow several domains, each containing its own central bank. The different domains will be linked via a single 'foreign sector'.
 
 The Government is assumed for our purposes to incorporate the Treasury and the central bank. Consequently the Government (via the Treasury) creates all the money that is created. See any source on Modern Money Theory, aka MMT, (e.g. [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf)) for a fuller explanation of this.
 
-The Government does not have to do very much in our models, though what it does is crucial, namely:
+The Government 'sector' does not have to do very much in our models, though what it does is crucial, namely:
 
 * financing the payment of 'public-sector' (i.e. civil service, NHS, armed services, etc) wages
 * receiving taxes and pre-tax deductions
