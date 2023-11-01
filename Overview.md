@@ -14,7 +14,7 @@ There are three 'measurables' in any model: time (in periods), balances (in curr
 
 ## Domains and Government
 
-There is one and only one government in a domain. The original version of Obson assumed the economy is 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, I am currently in the process of extending Obson to allow several domains, each containing its own central bank. The different domains will be linked via a single 'foreign sector'.
+There is one and only one government in a domain. The original version of Obson assumed the economy was 'closed'. That is, there is no foreign trade, only one currency, and only one government. This is of course unrealistic, I am currently in the process of extending Obson to allow several domains, each containing its own central bank. The different domains will be linked via a single 'foreign sector'.
 
 The Government is assumed for our purposes to incorporate the Treasury and the central bank. Consequently the Government (via the Treasury) creates all the money that is created. See any source on Modern Money Theory, aka MMT, (e.g. [Comprehensible Macro-Economics](https://github.com/Obson/SimX/blob/master/comprehensible-macro-economics-2017-1.pdf)) for a fuller explanation of this.
 
