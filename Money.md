@@ -6,7 +6,7 @@ In a sovereign nation money is created by Government and passed into the economy
 4. Payment of 'welfare' to individuals
 5. Supporting borrowing from banks via the Treasury and the Central Bank.
 
-It is also created by banks when they make loans, and destroyed when the loans are repaid. In this context note the [[Paradox of Interest | Paradox of Interest]]. Note however, that banks create 'bank money' and government creates Hire Powered Money. The distinction will be explained when I have time!
+It is also created by banks when they make loans, and destroyed when the loans are repaid. In this context note the [[Paradox of Interest | Paradox of Interest]]. Note however, that banks create 'bank money' and government creates 'High Powered Money'. The distinction will be explained when I have time!
 
 ## Definition ##
 
